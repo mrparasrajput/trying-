@@ -1,0 +1,79 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f6fc;
+    color: #222;
+    margin: 0;
+}
+
+header {
+    background: #1d3557;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding: 30px;
+}
+
+.form-section, .results-section {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+input, select, button {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+}
+
+button {
+    background: #457b9d;
+    color: white;
+    border: none;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background: #1d3557;
+}
+
+.results-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.result-card {
+    background: #fefefe;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    padding: 10px;
+    text-align: center;
+}
+
+.result-card img {
+    width: 100%;
+    border-radius: 4px;
+}
+
+footer {
+    text-align: center;
+    background: #1d3557;
+    color: white;
+    padding: 10px;
+    margin-top: 20px;
+}
